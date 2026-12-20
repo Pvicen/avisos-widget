@@ -47,7 +47,4 @@
     <!-- Alguien que ya no está en personas -->
     <color name="px">#ECE6FF</color>
     <color name="sobre_px">#6A6287</color>
-
-    <!-- Fondo del ícono de la app: fijo, no cambia con el modo oscuro -->
-    <color name="icono_fondo">#FF7A59</color>
 </resources>

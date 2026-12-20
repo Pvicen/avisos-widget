@@ -1,19 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Dibujo del icono, el mismo de icons/icono.svg de la app: una «a» blanca con el punto de aviso
+     en lima. Medidas de la app × 0,140625, desplazadas 18 (su cuadrado de 512 = la zona visible);
+     todo queda dentro de la zona segura (círculo de 66 en el centro). -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <group android:name="letra">
+        <!-- El hueco alrededor del punto: todo menos un círculo (el rectángulo va en un sentido y
+             el círculo en el contrario, así el recorte lo deja fuera) -->
+        <clip-path android:pathData="M0,0H108V108H0Z M77.90625,38.8125A8.71875,8.71875 0 1,0 60.46875,38.8125A8.71875,8.71875 0 1,0 77.90625,38.8125Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M38.53125,57.9375a12.09375,12.09375 0 1,0 24.1875,0a12.09375,12.09375 0 1,0 -24.1875,0"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="7.3125" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M66.375,49.21875L66.375,66.375"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="7.3125" />
+    </group>
     <path
-        android:fillColor="#00000000"
-        android:pathData="M28,54 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="6" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M41,54 l9,9 l18,-18"
-        android:strokeColor="#FFFFFF"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:strokeWidth="6" />
+        android:fillColor="#C8F36A"
+        android:pathData="M63.5625,38.8125a5.625,5.625 0 1,0 11.25,0a5.625,5.625 0 1,0 -11.25,0" />
 </vector>
