@@ -2,13 +2,15 @@
 
 Widget de Android que muestra los pendientes de la app
 [app-avisos](https://github.com/Pvicen/app-avisos) directamente en la pantalla de inicio,
-con el mismo estilo "Cálido" de la app (crema, coral y salvia, esquinas redondeadas y modo
-oscuro): texto, notas, fechas de vencimiento como etiquetas de color, una franja coral en los
-importantes y, si la lista la comparten varias personas, la inicial de quién anotó cada aviso.
+con el mismo estilo «Expresivo» de la app (lavanda, violeta, coral y lima, esquinas muy
+redondeadas y modo oscuro) y su mismo icono, la «a» con el punto lima: texto, notas, fechas de
+vencimiento como etiquetas de color, lo de hoy teñido de coral y lo vencido de rosa, una franja
+lima en los importantes y, si la lista la comparten varias personas, la inicial de quién anotó
+cada aviso.
 
 Desde el propio widget se puede:
 
-- **Marcar un aviso como hecho** tocando el círculo de su izquierda (desaparece al
+- **Marcar un aviso como hecho** tocando la casilla de su izquierda (desaparece al
   instante y pasa al historial de la app).
 - **Agregar un aviso** con el botón **+**, que abre una ventanita para escribirlo sin
   salir de la pantalla de inicio.

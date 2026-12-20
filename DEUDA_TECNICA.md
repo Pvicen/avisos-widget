@@ -3,6 +3,22 @@
 Errores o límites no críticos, anotados para no frenar el avance (método C.C.D. §3).
 Nada de esto es bloqueante ni pone en riesgo datos o seguridad.
 
+## Diseño «Expresivo» (2026-12-20)
+
+- **Sin la letra de la app (Bricolage Grotesque).** Los widgets no cargan fuentes propias de forma
+  fiable: el título va en la negrita gruesa del sistema (`sans-serif-black`), parecida pero no igual.
+- **Sin grupos ni cabeceras por día.** La app separa la lista por días y junta los importantes bajo
+  su número en lima; el widget sigue con una sola lista: el tinte de cada fila (hoy, vencido) y la
+  franja lima de los importantes hacen de guía.
+- **El tinte cambia al actualizar.** Va por el día (como en la app, un aviso de hoy cuya hora pasó
+  sigue en coral y solo su etiqueta pasa a roja); pasada la medianoche, lo de ayer sigue en coral
+  hasta la siguiente actualización (↻ o cada ~30 min).
+- **En Android 11 o anterior**, la nota y las etiquetas sobre fondo teñido fijan su color al
+  actualizar, igual que las iniciales y las fechas (ver «Cálido», abajo).
+- **Sin probar en el teléfono.** Lo compila la CI; en local solo se cotejaron los XML y sus
+  referencias, el icono contra el de la app (píxel a píxel) y una vista previa en el navegador con
+  los colores y dibujos reales.
+
 ## Guardar lugar desde Google Maps o Mundi (2026-10-13)
 
 - **Depende del formato de los enlaces de Google.** El punto se saca del enlace (`!3d…!4d…`, `?q=`,
@@ -44,10 +60,8 @@ Nada de esto es bloqueante ni pone en riesgo datos o seguridad.
 - **Reloj del teléfono.** «Hoy» y «ya pasó» usan la zona del teléfono; la hora guardada es la
   de España. Con el teléfono en otra zona horaria no cuadrarían.
 
-## Diseño "Cálido" e iniciales (2026-09-25)
+## Diseño "Cálido" e iniciales (2026-09-25; el diseño lo sustituyó «Expresivo»)
 
-- **Sin la letra Nunito.** Los widgets (RemoteViews) no cargan fuentes propias de forma
-  fiable; se usa la del sistema, así que el widget no calza al 100 % con la app.
 - **Colores de iniciales y fechas en Android 11 o anterior.** En Android 12+ se resuelven al
   pintar y siguen al modo oscuro; en versiones anteriores se fijan al actualizar, y si cambia
   el modo oscuro se corrigen en la siguiente actualización (↻ o cada ~30 min).
