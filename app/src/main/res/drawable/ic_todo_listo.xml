@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- «Todo al día»: check en un cuadrado redondeado lima, como en la app -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="56dp"
     android:height="56dp"
     android:viewportWidth="56"
     android:viewportHeight="56">
     <path
-        android:fillColor="@color/salvia_fondo"
-        android:pathData="M0,28 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0" />
+        android:fillColor="@color/lima"
+        android:pathData="M20,0h16a20,20 0 0,1 20,20v16a20,20 0 0,1 -20,20h-16a20,20 0 0,1 -20,-20v-16a20,20 0 0,1 20,-20z" />
     <path
         android:fillColor="#00000000"
-        android:pathData="M18,29 l7,7 l13,-14"
-        android:strokeColor="@color/salvia"
+        android:pathData="M17,28.5 l7.5,7.5 l14.5,-15"
+        android:strokeColor="@color/sobre_lima"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:strokeWidth="4" />
+        android:strokeWidth="4.5" />
 </vector>

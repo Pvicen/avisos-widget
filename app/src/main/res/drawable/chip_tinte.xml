@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Etiqueta neutra (o del coral de una persona) sobre una fila teñida: blanco velado, como en la app -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/chip_sobre_tinte" />
+    <corners android:radius="100dp" />
+</shape>

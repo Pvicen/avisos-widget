@@ -14,6 +14,11 @@ object Fechas {
     /** Ya venció, o es de hoy y su hora ya pasó (en la app, la etiqueta rellena). */
     const val VENCIDO = 3
 
+    /** Tinte de la fila, como en la app: por el día del aviso, no por su hora. */
+    const val TINTE_NINGUNO = 0
+    const val TINTE_HOY = 1
+    const val TINTE_VENCIDO = 2
+
     private val MESES = arrayOf(
         "ene", "feb", "mar", "abr", "may", "jun",
         "jul", "ago", "sep", "oct", "nov", "dic"
@@ -53,6 +58,24 @@ object Fechas {
             else "$texto · ${laHora.hour}:${"%02d".format(laHora.minute)}" to nivel
         } catch (e: Exception) {
             null
+        }
+    }
+
+    /**
+     * De hoy (coral) o de un día anterior (rosa); lo demás, sin tinte. Un aviso de hoy cuya hora ya
+     * pasó sigue teñido de hoy: solo su etiqueta pasa a roja, como en la app.
+     */
+    fun tinte(vence: String?): Int {
+        if (vence.isNullOrBlank()) return TINTE_NINGUNO
+        return try {
+            val dias = ChronoUnit.DAYS.between(LocalDate.now(), LocalDate.parse(vence))
+            when {
+                dias < 0L -> TINTE_VENCIDO
+                dias == 0L -> TINTE_HOY
+                else -> TINTE_NINGUNO
+            }
+        } catch (e: Exception) {
+            TINTE_NINGUNO
         }
     }
 

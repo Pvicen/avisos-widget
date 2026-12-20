@@ -68,7 +68,7 @@ class AvisosWidget : AppWidgetProvider() {
             }
             vistas.setTextViewText(R.id.estado, estado)
 
-            // Lista vacía: "Todo al día" con el check verde (o cómo entrar)
+            // Lista vacía: "Todo al día" con el check en lima (o cómo entrar)
             val textoVacio = when {
                 !haySesion -> "Toca para iniciar sesión"
                 actualizado == 0L -> "Cargando…"

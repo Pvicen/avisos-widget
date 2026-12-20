@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Botón + del widget: cuadrado redondeado violeta, como el + de la app -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
-    android:shape="oval">
-    <solid android:color="@color/acento_boton" />
+    android:shape="rectangle">
+    <solid android:color="@color/primario" />
+    <corners android:radius="13dp" />
 </shape>

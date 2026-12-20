@@ -1,33 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Estilo "Cálido" en modo oscuro -->
-    <color name="fondo_widget">#1B1613</color>
-    <color name="tarjeta">#262019</color>
-    <color name="borde">#3A3029</color>
-    <color name="borde_check">#6A574A</color>
-    <color name="texto">#F4EBE2</color>
-    <color name="suave">#B3A497</color>
-    <color name="acento">#FF8A6A</color>
-    <color name="acento_boton">#FF8A6A</color>
-    <color name="sobre_acento">#2A120A</color>
-    <color name="salvia">#8FC596</color>
-    <color name="salvia_fondo">#24372A</color>
+    <!-- Estilo «Expresivo» en modo oscuro (los colores del icono no cambian) -->
+    <color name="fondo_widget">#120F1B</color>
+    <color name="tarjeta">#1D1929</color>
+    <color name="borde">#2A2440</color>
+    <color name="contenedor">#2A2440</color>
+    <color name="texto">#EFEAFF</color>
+    <color name="suave">#A69EC6</color>
+    <color name="borde_check">#5D5480</color>
+    <color name="borde_check_coral">#8C4B3B</color>
+    <color name="borde_check_rojo">#8A4262</color>
+    <color name="chip_sobre_tinte">#42000000</color>
 
-    <color name="chip_hoy_fondo">#4A2319</color>
-    <color name="chip_hoy_texto">#FFB59F</color>
-    <color name="chip_pronto_fondo">#45341A</color>
-    <color name="chip_pronto_texto">#F5CF85</color>
-    <color name="chip_normal_fondo">#332A24</color>
-    <color name="chip_normal_texto">#CDBDB0</color>
+    <color name="primario">#BBA9FF</color>
+    <color name="sobre_primario">#1F0F5E</color>
+    <color name="coral">#FF9478</color>
+    <color name="sobre_coral">#3D0D02</color>
+    <color name="coral_cont">#4D2015</color>
+    <color name="sobre_coral_cont">#FFD8CC</color>
+    <color name="rojo">#FF7A7D</color>
+    <color name="sobre_rojo">#3D0306</color>
+    <color name="rojo_cont">#4A1730</color>
+    <color name="sobre_rojo_cont">#FFD6D6</color>
+    <color name="lima">#B8E65C</color>
+    <color name="sobre_lima">#1A2900</color>
 
-    <color name="p0_fondo">#25402A</color>
-    <color name="p0_texto">#A9DCAE</color>
-    <color name="p1_fondo">#4A2319</color>
-    <color name="p1_texto">#FFB59F</color>
-    <color name="p2_fondo">#45341A</color>
-    <color name="p2_texto">#F5CF85</color>
-    <color name="p3_fondo">#342A4F</color>
-    <color name="p3_texto">#CBBCF2</color>
-    <color name="px_fondo">#332A24</color>
-    <color name="px_texto">#B3A497</color>
+    <color name="p0">#FF9478</color>
+    <color name="sobre_p0">#3D0D02</color>
+    <color name="p0_cont">#4D2015</color>
+    <color name="sobre_p0_cont">#FFD8CC</color>
+    <color name="p1">#BBA9FF</color>
+    <color name="sobre_p1">#1F0F5E</color>
+    <color name="p1_cont">#3A2A8E</color>
+    <color name="sobre_p1_cont">#E6DFFF</color>
+    <color name="p2">#4FD6A2</color>
+    <color name="sobre_p2">#00291A</color>
+    <color name="p2_cont">#12382A</color>
+    <color name="sobre_p2_cont">#B9F2D9</color>
+    <color name="p3">#FF8DC2</color>
+    <color name="sobre_p3">#3D0021</color>
+    <color name="p3_cont">#4A1730</color>
+    <color name="sobre_p3_cont">#FFD3E7</color>
+    <color name="px">#2A2440</color>
+    <color name="sobre_px">#A69EC6</color>
 </resources>

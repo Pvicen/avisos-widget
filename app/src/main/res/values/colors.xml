@@ -1,37 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Estilo "Cálido", el mismo de la app: crema, coral y salvia -->
-    <color name="fondo_widget">#FBF5EE</color>
-    <color name="tarjeta">#FFFDF9</color>
-    <color name="borde">#EFE2D4</color>
-    <color name="borde_check">#CDB8A6</color>
-    <color name="texto">#3B2F2A</color>
-    <color name="suave">#9B8B80</color>
-    <color name="acento">#FF7A59</color>
-    <color name="acento_boton">#E8603A</color>
-    <color name="sobre_acento">#FFFFFF</color>
-    <color name="salvia">#7FB685</color>
-    <color name="salvia_fondo">#E3F1E2</color>
+    <!-- Estilo «Expresivo» (20/12/2026), el mismo de la app: lavanda, violeta, coral y lima.
+         Los valores son los de las variables del principio de style.css en app-avisos. -->
+    <color name="fondo_widget">#F6F2FF</color>
+    <color name="tarjeta">#FFFFFF</color>
+    <color name="borde">#ECE6FF</color>
+    <color name="contenedor">#ECE6FF</color>
+    <color name="texto">#1B1431</color>
+    <color name="suave">#6A6287</color>
+    <color name="borde_check">#B9B0D8</color>
+    <color name="borde_check_coral">#EAA390</color>
+    <color name="borde_check_rojo">#E99DB0</color>
+    <!-- Etiquetas neutras sobre una fila teñida (de hoy o vencida): blanco velado -->
+    <color name="chip_sobre_tinte">#B8FFFFFF</color>
 
-    <!-- Etiquetas de fecha -->
-    <color name="chip_hoy_fondo">#FFE1D7</color>
-    <color name="chip_hoy_texto">#A8391A</color>
-    <color name="chip_pronto_fondo">#FDECCC</color>
-    <color name="chip_pronto_texto">#8A5A0C</color>
-    <color name="chip_normal_fondo">#F3E8DC</color>
-    <color name="chip_normal_texto">#6B5A4E</color>
+    <color name="primario">#5B3DF5</color>
+    <color name="sobre_primario">#FFFFFF</color>
+    <color name="coral">#F4512C</color>
+    <color name="sobre_coral">#FFFFFF</color>
+    <color name="coral_cont">#FFE3DB</color>
+    <color name="sobre_coral_cont">#7E2510</color>
+    <color name="rojo">#E0393E</color>
+    <color name="sobre_rojo">#FFFFFF</color>
+    <color name="rojo_cont">#FFDBE4</color>
+    <color name="sobre_rojo_cont">#7A1519</color>
+    <color name="lima">#C8F36A</color>
+    <color name="sobre_lima">#213300</color>
 
-    <!-- Iniciales de cada persona: mismo orden y colores que en la app -->
-    <color name="p0_fondo">#DCEFDC</color>
-    <color name="p0_texto">#2F6B36</color>
-    <color name="p1_fondo">#FFE1D7</color>
-    <color name="p1_texto">#A8391A</color>
-    <color name="p2_fondo">#FDECCC</color>
-    <color name="p2_texto">#8A5A0C</color>
-    <color name="p3_fondo">#E9E3F7</color>
-    <color name="p3_texto">#54408F</color>
-    <color name="px_fondo">#F3E8DC</color>
-    <color name="px_texto">#9B8B80</color>
+    <!-- Cada persona: lleno (su inicial) y suave («Para …»), en el mismo orden y colores que la app -->
+    <color name="p0">#F4512C</color>
+    <color name="sobre_p0">#FFFFFF</color>
+    <color name="p0_cont">#FFE3DB</color>
+    <color name="sobre_p0_cont">#7E2510</color>
+    <color name="p1">#5B3DF5</color>
+    <color name="sobre_p1">#FFFFFF</color>
+    <color name="p1_cont">#E2D9FF</color>
+    <color name="sobre_p1_cont">#2A1580</color>
+    <color name="p2">#0E8F62</color>
+    <color name="sobre_p2">#FFFFFF</color>
+    <color name="p2_cont">#D2F4E4</color>
+    <color name="sobre_p2_cont">#00492F</color>
+    <color name="p3">#D63C88</color>
+    <color name="sobre_p3">#FFFFFF</color>
+    <color name="p3_cont">#FFDCEC</color>
+    <color name="sobre_p3_cont">#75103F</color>
+    <!-- Alguien que ya no está en personas -->
+    <color name="px">#ECE6FF</color>
+    <color name="sobre_px">#6A6287</color>
 
     <!-- Fondo del ícono de la app: fijo, no cambia con el modo oscuro -->
     <color name="icono_fondo">#FF7A59</color>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Mañana o en pocos días: lima, como en la app -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <solid android:color="@color/chip_pronto_fondo" />
-    <corners android:radius="10dp" />
+    <solid android:color="@color/lima" />
+    <corners android:radius="100dp" />
 </shape>

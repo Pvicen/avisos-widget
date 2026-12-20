@@ -2,12 +2,12 @@
 <resources>
     <style name="Tema" parent="@android:style/Theme.Material.Light">
         <item name="android:colorPrimary">@color/fondo_widget</item>
-        <item name="android:colorAccent">@color/acento_boton</item>
+        <item name="android:colorAccent">@color/primario</item>
         <item name="android:windowBackground">@color/fondo_widget</item>
     </style>
 
     <style name="TemaDialogo" parent="@android:style/Theme.Material.Light.Dialog.NoActionBar">
-        <item name="android:colorAccent">@color/acento_boton</item>
+        <item name="android:colorAccent">@color/primario</item>
         <item name="android:windowBackground">@drawable/fondo_dialogo</item>
     </style>
 </resources>

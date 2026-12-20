@@ -4,16 +4,18 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
 
+    <!-- El fondo (tinte del día y franja de los importantes), la casilla y los colores de las
+         etiquetas los pone ListaService en cada fila -->
     <LinearLayout
         android:id="@+id/tarjeta"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/tarjeta"
         android:orientation="horizontal"
-        android:paddingLeft="4dp"
-        android:paddingTop="6dp"
+        android:paddingLeft="5dp"
+        android:paddingTop="7dp"
         android:paddingRight="10dp"
-        android:paddingBottom="8dp">
+        android:paddingBottom="9dp">
 
         <ImageView
             android:id="@+id/check"
@@ -21,8 +23,7 @@
             android:layout_height="40dp"
             android:contentDescription="@string/marcar_hecho"
             android:padding="9dp"
-            android:src="@drawable/ic_circulo"
-            android:tint="@color/borde_check" />
+            android:src="@drawable/ic_casilla" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -36,10 +37,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:ellipsize="end"
-                android:fontFamily="sans-serif-medium"
+                android:fontFamily="sans-serif"
                 android:maxLines="2"
                 android:textColor="@color/texto"
-                android:textSize="15sp" />
+                android:textSize="15sp"
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/nota"
@@ -51,7 +53,7 @@
                 android:textColor="@color/suave"
                 android:textSize="12sp" />
 
-            <!-- Etiquetas: «Para ti» y la fecha. Cada una lleva su margen: si no se ve, no ocupa -->
+            <!-- Etiquetas: «Para ti», el lugar y la fecha. Cada una lleva su margen: si no se ve, no ocupa -->
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -61,17 +63,17 @@
                     android:id="@+id/para"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
+                    android:layout_marginTop="6dp"
                     android:layout_marginRight="5dp"
                     android:background="@drawable/chip_px"
                     android:ellipsize="end"
                     android:fontFamily="sans-serif"
                     android:maxLines="1"
-                    android:paddingLeft="8dp"
-                    android:paddingTop="1dp"
-                    android:paddingRight="8dp"
-                    android:paddingBottom="2dp"
-                    android:textColor="@color/px_texto"
+                    android:paddingLeft="9dp"
+                    android:paddingTop="2dp"
+                    android:paddingRight="9dp"
+                    android:paddingBottom="3dp"
+                    android:textColor="@color/sobre_px"
                     android:textSize="11sp"
                     android:textStyle="bold"
                     android:visibility="gone" />
@@ -80,17 +82,17 @@
                     android:id="@+id/lugar"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
+                    android:layout_marginTop="6dp"
                     android:layout_marginRight="5dp"
                     android:background="@drawable/chip_normal"
                     android:ellipsize="end"
                     android:fontFamily="sans-serif"
                     android:maxLines="1"
-                    android:paddingLeft="8dp"
-                    android:paddingTop="1dp"
-                    android:paddingRight="8dp"
-                    android:paddingBottom="2dp"
-                    android:textColor="@color/chip_normal_texto"
+                    android:paddingLeft="9dp"
+                    android:paddingTop="2dp"
+                    android:paddingRight="9dp"
+                    android:paddingBottom="3dp"
+                    android:textColor="@color/texto"
                     android:textSize="11sp"
                     android:textStyle="bold"
                     android:visibility="gone" />
@@ -99,16 +101,16 @@
                     android:id="@+id/vence"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/chip_normal"
                     android:ellipsize="end"
                     android:fontFamily="sans-serif"
                     android:maxLines="1"
-                    android:paddingLeft="8dp"
-                    android:paddingTop="1dp"
-                    android:paddingRight="8dp"
-                    android:paddingBottom="2dp"
-                    android:textColor="@color/chip_normal_texto"
+                    android:paddingLeft="9dp"
+                    android:paddingTop="2dp"
+                    android:paddingRight="9dp"
+                    android:paddingBottom="3dp"
+                    android:textColor="@color/texto"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -121,11 +123,10 @@
             android:layout_marginLeft="6dp"
             android:layout_marginTop="7dp"
             android:background="@drawable/avatar_px"
-            android:fontFamily="sans-serif"
+            android:fontFamily="sans-serif-black"
             android:gravity="center"
-            android:textColor="@color/px_texto"
+            android:textColor="@color/sobre_px"
             android:textSize="12sp"
-            android:textStyle="bold"
             android:visibility="gone" />
     </LinearLayout>
 </FrameLayout>
